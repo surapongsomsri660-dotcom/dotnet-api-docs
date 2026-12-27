@@ -1,4 +1,4 @@
-# .NET API Reference Docs
+#start # .NET API Reference Docs
 
 This repository contains documentation for the .NET API reference for .NET 8+ and package-provided APIs. We track all work for this repository using [GitHub issues](https://github.com/dotnet/dotnet-api-docs/issues). The documentation for APIs is built from the text and code snippets in this repo, and from the samples in the [dotnet/samples](https://github.com/dotnet/samples) repository.
 
